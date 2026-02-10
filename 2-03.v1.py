@@ -122,6 +122,8 @@
 # -----
 #  1111
 
+# Algorithmic time complexity: O(0)
+
 from timeit import default_timer as timer
 
 # start benchmark

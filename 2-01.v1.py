@@ -33,7 +33,7 @@
 #
 # Now we just need to verify wich sums give 100.
 
-# Algorithmic complexity: O(n**5)
+# Algorithmic complexity: O(n ** 5)
 
 from timeit import default_timer as timer
 

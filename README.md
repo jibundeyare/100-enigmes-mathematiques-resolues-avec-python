@@ -5,7 +5,7 @@ Ce repo contient mes réponses aux énigmes du livre de Nicolas Lecouvey,
 Ellipses en 2018.
 
 Dans son ouvrage, l'auteur propose des solutions qui utilisent des
-libraries standards livrées avec Python (notammen `itertools`).
+libraries standards livrées avec Python (notamment `itertools`).
 Mais pour aiguiser mes compétences algorithmiques, je me suis astreins à
 ne pas en utiliser du tout.
 
@@ -27,7 +27,7 @@ La complexité algorithmique en temps est précisée dès le premier script
 partir du script `2-06.py`.
 
 Dans la mesure de mes capacités, j'ai privilégié une approche
-analytique à une approche systématique (brute force).
+analytique à une approche calculatoire (brute force).
 
 Enfin, dernier point, dans les scripts, mes commentaires et analyses
 sont en anglais.

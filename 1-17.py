@@ -17,7 +17,7 @@
 # sum of two consecutive numbers must be contained in the list of
 # possible squares.
 
-# Algorithmic complexity: O(n³)
+# Algorithmic complexity: O(n ** 3)
 
 from timeit import default_timer as timer
 

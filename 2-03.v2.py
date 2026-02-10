@@ -44,7 +44,7 @@
 # Now, finding six numbers that sum up to 1664 is just a matter of
 # finding the right combination.
 
-# Algorithmic complexity: O(?)
+# Algorithmic complexity: O(n ** 3)
 
 from timeit import default_timer as timer
 

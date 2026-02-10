@@ -1,7 +1,7 @@
 # 100 énigmes mathématiques résolues avec python
 # 1.05
 
-# Algorithmic complexity: O(n²)
+# Algorithmic complexity: O(n ** 2)
 
 from timeit import default_timer as timer
 

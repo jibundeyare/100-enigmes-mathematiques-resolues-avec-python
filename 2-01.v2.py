@@ -21,7 +21,7 @@
 # Now that we have all the possible positions of the three operators,
 # we can create all the possible sums of the nine digits.
 
-# Algorithmic complexity: O(n**5)
+# Algorithmic complexity: O(n ** 5)
 
 from timeit import default_timer as timer
 

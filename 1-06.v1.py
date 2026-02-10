@@ -19,7 +19,7 @@
 #
 # 81 = 9 ** 2
 #
-# Algorithmic complexity: O(n³)
+# Algorithmic complexity: O(n ** 3)
 
 from timeit import default_timer as timer
 

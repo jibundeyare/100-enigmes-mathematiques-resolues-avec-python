@@ -64,7 +64,7 @@
 #
 # Thus, the highest possible value of d is 195.
 
-# Algorithmic time complexity: O(?)
+# Algorithmic time complexity: O(n ** 5)
 # Algorithmic space complexity: O(?)
 
 from timeit import default_timer as timer

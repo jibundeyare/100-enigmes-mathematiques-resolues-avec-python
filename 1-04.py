@@ -8,7 +8,7 @@
 # 9999 ** 2 == 99980001
 # 10000 ** 2 == 100000000
 #
-# Algorithmic complexity: O(n²)
+# Algorithmic complexity: O(n ** 2)
 
 from timeit import default_timer as timer
 

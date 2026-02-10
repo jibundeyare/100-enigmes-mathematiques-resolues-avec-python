@@ -26,6 +26,8 @@
 # <=> 98 * y + (- 199 / 100) * x - 130 = 0
 # <=> 98 * y - (199 / 100) * x - 130 = 0
 
+# Algorithmic time complexity: O(n ** 2)
+
 from timeit import default_timer as timer
 
 # start benchmark

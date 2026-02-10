@@ -44,5 +44,3 @@ end = timer()
 duration = end - start
 print('duration:', duration)
 
-# duration: 1.9919825717806816e-06
-
