@@ -17,5 +17,5 @@ start = timer()
 # stop benchmark
 end = timer()
 duration = end - start
-print(f'{duration=}')
+print(f'duration={duration}')
 
