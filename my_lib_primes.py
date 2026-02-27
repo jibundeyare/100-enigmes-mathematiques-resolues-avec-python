@@ -46,6 +46,20 @@ def get_primes_slow(limit: int) -> list:
 
     return primes
 
+def get_prime_factors(n: int, primes: list) -> dict:
+    prime_factors = {}
+
+    for prime in primes:
+        while n % prime == 0:
+            if prime not in prime_factors:
+                prime_factors[prime] = 1
+            else:
+                prime_factors[prime] += 1
+
+            n /= prime
+
+    return prime_factors
+
 if __name__ == '__main__':
     result = is_divisible(3, 2)
     print(result)
