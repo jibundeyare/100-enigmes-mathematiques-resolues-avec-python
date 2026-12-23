@@ -1,3 +1,54 @@
+def prime_sieve_dict(n: int) -> dict:
+    """Erathostenes' prime sieve algorithm"""
+
+    numbers = {i: True for i in range(n + 1)}
+    numbers[0] = False
+    numbers[1] = False
+
+    for i in range(2, n + 1):
+        if not numbers[i]:
+            continue
+
+        for j in range(i + i, n + 1, i):
+            numbers[j] = False
+
+    return numbers
+
+def prime_sieve_list(n: int) -> list:
+    """Erathostenes' prime sieve algorithm"""
+
+    numbers = {i: True for i in range(n + 1)}
+    numbers[0] = False
+    numbers[1] = False
+
+    for i in range(2, n + 1):
+        if not numbers[i]:
+            continue
+
+        for j in range(i + i, n + 1, i):
+            numbers[j] = False
+
+    return [key for key, value in numbers.items() if value]
+
+def is_prime(n: int) -> bool:
+    if n == 1:
+        return False
+    elif n == 2:
+        return True
+    elif n % 2 == 0:
+        return False
+
+    divisor = 3
+    limit = n ** (1 / 2) + 1
+
+    while divisor < limit:
+        if n % divisor == 0:
+            return False
+
+        divisor += 2
+
+    return True
+
 def is_divisible(dividend: int, divisor: int) -> bool:
     my_sum = 0
 
@@ -23,6 +74,25 @@ def get_primes(limit: int) -> list:
 
         if is_prime:
             primes.append(n)
+
+        n += 2
+
+    return primes
+
+def get_primes_set(limit: int) -> set:
+    primes = {2}
+    n = 3
+
+    while n <= limit:
+        is_prime = True
+
+        for prime in primes:
+            if n % prime == 0:
+                is_prime = False
+                break
+
+        if is_prime:
+            primes.add(n)
 
         n += 2
 
@@ -70,3 +140,8 @@ if __name__ == '__main__':
     primes = get_primes(100)
     print(primes)
 
+    primes = prime_sieve_dict(100)
+    print(primes)
+
+    primes = prime_sieve_list(100)
+    print(primes)
